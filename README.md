@@ -1,9 +1,9 @@
-<h1 align="center">Dang Thanh Tuan</h1>
-<p align="center"><b>AI Engineer · RAG · LLM Applications · AI Agents</b></p>
+<h1 align="center">Trần Tiến Đạt</h1>
+<p align="center"><b>Ăn · Chơi · Nhảy · Múa</b></p>
 
 <p align="center">
-  <a href="mailto:dangthanhtuan30042005@gmail.com"><img src="https://img.shields.io/badge/Email-dangthanhtuan30042005%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.facebook.com/dangthanhtuna"><img src="https://img.shields.io/badge/Facebook-dangthanhtuna-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="mailto:tiendattransolidphys@gmail.com"><img src="https://img.shields.io/badge/Email-tiendattransolidphys@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="[https://www.facebook.com/dangthanhtuna](https://www.facebook.com/solidphys/)"><img src="https://img.shields.io/badge/Facebook-dangthanhtuna-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City-2E7D32?style=flat&logo=googlemaps&logoColor=white" alt="Location">
 </p>
 
