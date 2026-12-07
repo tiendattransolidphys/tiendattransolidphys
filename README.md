@@ -59,3 +59,7 @@ Currently looking for **AI Engineer** opportunities.
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tuandang304&hide_border=true&theme=github-dark-blue" alt="GitHub streak">
 </p>
+
+<p align="center">
+  <img src="https://readme-clock.vercel.app/api/clock" alt="Vietnam Clock" />
+</p>
