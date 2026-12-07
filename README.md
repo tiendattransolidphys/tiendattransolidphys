@@ -4,14 +4,14 @@
 <p align="center">
   <a href="mailto:tiendattransolidphys@gmail.com"><img src="https://img.shields.io/badge/Email-tiendattransolidphys@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="[https://www.facebook.com/dangthanhtuna](https://www.facebook.com/solidphys/)"><img src="https://img.shields.io/badge/Facebook-trantiendat-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City-2E7D32?style=flat&logo=googlemaps&logoColor=white" alt="Location">
+  <img src="https://img.shields.io/badge/Location-Hanoi Capital City-2E7D32?style=flat&logo=googlemaps&logoColor=white" alt="Location">
 </p>
 
 ---
 
 ## About
 
-I am an Artificial Intelligence student at **FPT University** (GPA 3.6/4.0, expected 2027) who builds AI systems that go beyond the demo stage. My work centers on **Retrieval-Augmented Generation**, **LLM-powered applications** and **AI agents**, taken from prototype through evaluation to deployment on the cloud.
+I am an Artificial Intelligence student at **VNU University of Science, Hanoi** (GPA 3.23/4.0, expected 2024) who builds AI systems that go beyond the demo stage. My work centers on **Retrieval-Augmented Generation**, **LLM-powered applications** and **AI agents**, taken from prototype through evaluation to deployment on the cloud.
 
 - Designing end-to-end RAG pipelines: structure-aware chunking, embeddings, hybrid vector + knowledge-graph retrieval
 - Building chatbots and agents on managed platforms (Amazon Bedrock AgentCore) and self-hosted open-source LLMs via Ollama
